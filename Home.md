@@ -17,7 +17,6 @@ The goal is to validate functional behavior, UI consistency, edge cases, and cro
 ## 📚 Documentation Index
 
 ### ✔ Testing Documentation
-- [Test Strategy](Test-Strategy)
 - [Test Plan](Test-Plan)
 - [Test Cases](Test-Cases)
     - [Search Bar Tests](Search-Bar-Tests)

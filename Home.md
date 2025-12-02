@@ -1,2 +1,2 @@
-Welcome to the ThriftBooks-testing wiki!
-[Test Plan_ ThriftBooks .pdf](https://github.com/user-attachments/files/23888603/Test.Plan_.ThriftBooks.pdf)
+
+<img width="689" height="161" alt="image" src="https://github.com/user-attachments/assets/e64295e3-23c5-48e8-bdb5-4f92e2023644" />

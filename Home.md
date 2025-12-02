@@ -1,7 +1,7 @@
 # ThriftBooks Automation Test Project
 
 Welcome to the official documentation for my ThriftBooks Capstone Automation Project.  
-This Wiki includes the Test Strategy, Test Plan, Test Cases, Defect Log, and an overview of the automation framework built using WebDriverIO.
+This Wiki includes Test Plan, Test Cases, Defect Log, and an overview of the automation framework built using WebDriverIO.
 
 ## 📌 Project Summary
 This project automates testing for three core UI components of ThriftBooks.com:

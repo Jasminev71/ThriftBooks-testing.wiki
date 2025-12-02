@@ -28,7 +28,7 @@ The goal is to validate functional behavior, UI consistency, edge cases, and cro
 - [Automation Framework Overview](Automation-Framework-Overview)
 - [Page Object Model (POM) Structure](Page-Object-Model)
 - [How to Run the Tests](How-to-Run-the-Tests)
-- [Future Enhancements](Future-Enhancements)
+
 
 ---
 

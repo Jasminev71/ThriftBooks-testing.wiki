@@ -35,7 +35,7 @@ The goal is to validate functional behavior, UI consistency, edge cases, and cro
 ## 🎯 Goals of This Project
 - Demonstrate an automation-first testing approach  
 - Achieve near 100% test coverage of the three selected UI components  
-- Showcase SDET skills using WebDriverIO and Page Object Model  
+- Showcase SQA skills using WebDriverIO and Page Object Model  
 - Provide clear, industry-style testing documentation  
 
 ---

@@ -21,7 +21,7 @@ The goal is to validate functional behavior, UI consistency, edge cases, and cro
 - [Test Cases](Test-Cases)
     - [Search Bar Tests](Search-Bar-Tests)
     - [Format Selection Tests](Format-Selection-Tests)
-    - [Filter Tag Tests](Filter-Tag-Tests)
+    - [Selected Section](Selected-Section-Tests)
 - [Defect Log](Defect-Log)
 
 ### ✔ Automation Documentation

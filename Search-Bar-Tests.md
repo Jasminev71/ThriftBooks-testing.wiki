@@ -99,7 +99,7 @@ The results page should display “We couldn't find a match for invalid string.�
 ---
 
 <details>
-<summary><strong>SB-05: [ThriftBooks.com] Empty search queries – </strong></summary>
+<summary><strong>SB-05: [ThriftBooks.com] Empty search queries </strong></summary>
 
 ### **Description**  
 
@@ -124,7 +124,7 @@ The search results page will show default results while staying stable.
 ---
 
 <details>
-<summary><strong>SB-06: [ThriftBooks.com] Search bar using special characters  – </strong></summary>
+<summary><strong>SB-06: [ThriftBooks.com] Search bar using special characters </strong></summary>
 
 ### **Description**  
 This test will verify that the search bar can handle special characters without returning errors.
@@ -149,7 +149,7 @@ The search results page should return “We couldn't find a match for "#$^*()".�
 ---
 
 <details>
-<summary><strong>SB-07: [ThriftBooks.com] Extra spacing between search queries – </strong></summary>
+<summary><strong>SB-07: [ThriftBooks.com] Extra spacing between search queries </strong></summary>
 
 ### **Description**  
 
@@ -176,7 +176,7 @@ The search results page should return the same results as the title without whit
 ---
 
 <details>
-<summary><strong>SB-08: [ThriftBooks.com] Inconsistent case cap in search  – </strong></summary>
+<summary><strong>SB-08: [ThriftBooks.com] Inconsistent case cap in search </strong></summary>
 
 ### **Description**  
 This test confirms that the search result will remain accurate regardless of letter caps randomly inserted in the book title 
@@ -203,10 +203,7 @@ Results should return the same as the regular cap spelling of the book title on 
 ---
 
 <details>
-<summary><strong>SB-09: [ThriftBooks.com] Single character search
-
-
- – </strong></summary>
+<summary><strong>SB-09: [ThriftBooks.com] Single character search </strong></summary>
 
 ### **Description**  
 This test is to ensure the website can handle a broad search using a single character.
@@ -236,7 +233,7 @@ A broad set of results containing the single character should appear on the resu
 ---
 
 <details>
-<summary><strong>SB-10: [ThriftBooks.com] Long search query– </strong></summary>
+<summary><strong>SB-10: [ThriftBooks.com] Long search query </strong></summary>
 
 ### **Description**  
 This test is to ensure that the search bar handles extremly long input with expereining a UI failure

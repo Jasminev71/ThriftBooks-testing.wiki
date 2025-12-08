@@ -7,8 +7,8 @@ This Wiki includes Test Plan, Test Cases, Defect Log, and an overview of the aut
 This project automates testing for three core UI components of ThriftBooks.com:
 
 1. **Search Bar**
-2. **Format Selection Buttons (Book Detail Page)**
-3. **Selected Filter Tags (Search Results Page)**
+2. **Format Selection Buttons  on Book Detail Page**
+3. **Selected Section Filter Tags**
 
 The goal is to validate functional behavior, UI consistency, edge cases, and cross-browser compatibility.
 
@@ -23,12 +23,6 @@ The goal is to validate functional behavior, UI consistency, edge cases, and cro
     - [Format Selection Tests](Format-Selection-Tests)
     - [Selected Section](Selected-Section-Tests)
 - [Defect Log](Defect-Log)
-
-### ✔ Automation Documentation
-- [Automation Framework Overview](Automation-Framework-Overview)
-- [Page Object Model (POM) Structure](Page-Object-Model)
-- [How to Run the Tests](How-to-Run-the-Tests)
-
 
 ---
 

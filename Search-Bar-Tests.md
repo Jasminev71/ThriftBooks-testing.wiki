@@ -5,7 +5,7 @@ Below are all automated and manual test cases for the ThriftBooks Search Bar com
 ---
 
 <details>
-<summary><strong>SB-01</strong></summary>
+<summary><strong>SB-01: [ThriftBooks.com] Basic Search</strong></summary>
 
 ### **Description**  
 

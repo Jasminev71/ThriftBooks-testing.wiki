@@ -114,7 +114,7 @@ The user will attempt to submit an empty search to confirm that the correct defa
 
 2. Press enter
 
-3 .Observe default results
+3. Observe default results
 
 ### **Expected Result**  
 
@@ -149,105 +149,112 @@ The search results page should return “We couldn't find a match for "#$^*()".�
 ---
 
 <details>
-<summary><strong>SB-0: [ThriftBooks.com]  – </strong></summary>
+<summary><strong>SB-07: [ThriftBooks.com] Extra spacing between search queries – </strong></summary>
 
 ### **Description**  
 
-
+This test ensures that the search bar ignores unnecessary whitespace and returns accurate results.
 ### **Test Scenario**  
-
+The user will enter a valid book title or author with two spaces in the front and back to verify that the search handles white spaces correctly. 
 ### **Preconditions**  
-
+* Navigate to http://www.thriftbooks.com/
 
 ### **Test Steps**  
+1. In the top right corner, press the search bar
 
+2. Enter the Query with two spaces in front of the title and behind the title
+
+Example: “  Mistborn  “
+
+3. Press enter 
 
 ### **Expected Result**  
 
+The search results page should return the same results as the title without whitespaces
+</details>
+
+---
+
+<details>
+<summary><strong>SB-08: [ThriftBooks.com] Inconsistent case cap in search  – </strong></summary>
+
+### **Description**  
+This test confirms that the search result will remain accurate regardless of letter caps randomly inserted in the book title 
+
+### **Test Scenario**  
+The user will enter a title with mixed cases to ensure that the search bar ignores the inconsistencies. 
+### **Preconditions**  
+* Navigate to http://www.thriftbooks.com/
+
+### **Test Steps**  
+1. In the top right corner, press the search bar
+
+2. Enter the book title with inconsistent upper/lower case letters
+
+Example: “MiStBoRn”
+
+3. Press Enter
+
+### **Expected Result**  
+
+Results should return the same as the regular cap spelling of the book title on the results page
+</details>
+
+---
+
+<details>
+<summary><strong>SB-09: [ThriftBooks.com] Single character search
+
+
+ – </strong></summary>
+
+### **Description**  
+This test is to ensure the website can handle a broad search using a single character.
+
+
+
+### **Test Scenario**  
+The user will only enter a single character 
+
+
+### **Preconditions**  
+* Navigate to http://www.thriftbooks.com/
+
+### **Test Steps**  
+
+1. On the top, press on the search bar
+
+2. Enter a single character
+
+3. Press enter
+### **Expected Result**  
+
+A broad set of results containing the single character should appear on the results page
 
 </details>
 
 ---
 
 <details>
-<summary><strong>SB-0: [ThriftBooks.com]  – </strong></summary>
+<summary><strong>SB-10: [ThriftBooks.com] Long search query– </strong></summary>
 
 ### **Description**  
-
+This test is to ensure that the search bar handles extremly long input with expereining a UI failure
 
 ### **Test Scenario**  
-
+User will enter a verly long string to confirm that website remains stable under extreme input
 ### **Preconditions**  
-
+* Navigate to http://www.thriftbooks.com/
 
 ### **Test Steps**  
 
+1. On the top of the page, press on the search bar
 
+2. Enter a long string( 250+ characters)
+
+3. Press enter 
 ### **Expected Result**  
-
-
-</details>
-
----
-
-<details>
-<summary><strong>SB-0: [ThriftBooks.com] – </strong></summary>
-
-### **Description**  
-
-
-### **Test Scenario**  
-
-### **Preconditions**  
-
-
-### **Test Steps**  
-
-
-### **Expected Result**  
-
-
-</details>
-
----
-
-<details>
-<summary><strong>SB-0: [ThriftBooks.com] – </strong></summary>
-
-### **Description**  
-
-
-### **Test Scenario**  
-
-### **Preconditions**  
-
-
-### **Test Steps**  
-
-
-### **Expected Result**  
-
-
-</details>
-
----
-
-<details>
-<summary><strong>SB-0: [ThriftBooks.com] – </strong></summary>
-
-### **Description**  
-
-
-### **Test Scenario**  
-
-### **Preconditions**  
-
-
-### **Test Steps**  
-
-
-### **Expected Result**  
-
+The website should handle the user input without freezing, crashing, or returning errors, and display a “We couldn't find a match for” message.
 
 </details>
 
